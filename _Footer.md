@@ -1,0 +1,1 @@
+Para conocer más acerca del spike sorting leer [ Spike sorting, Rodrigo Quian Quiroga (2007), Scholarpedia, 2(12):3583.](http://www.scholarpedia.org/article/Spike_sorting)
